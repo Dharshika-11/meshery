@@ -545,7 +545,7 @@ const TabBar = ({ openImportModal, openCreateModal, view, openRelationshipModal 
             onClick={openRelationshipModal}
             style={{ display: 'flex' }}
             disabled={false}
-            startIcon={<LinkIcon />}
+            startIcon={<LinkIcon style={{ color: 'inherit' }} />}
             data-testid="TabBar-Button-CreateRelationship"
           >
             Create Relationship
